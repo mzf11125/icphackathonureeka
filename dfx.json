@@ -1,0 +1,26 @@
+{
+  "canisters": {
+    "icphackathonureeka_backend": {
+      "main": "src/icphackathonureeka_backend/main.mo",
+      "type": "motoko"
+    },
+    "icphackathonureeka_frontend": {
+      "dependencies": [
+        "icphackathonureeka_backend"
+      ],
+      "source": [
+        "src/icphackathonureeka_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "icphackathonureeka_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
